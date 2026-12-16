@@ -168,7 +168,6 @@ The project predicts whether a customer is likely to leave the service or contin
 - Pandas
 - NumPy
 - Matplotlib
-- Seaborn
 - Scikit-learn
 - Machine Learning
 
